@@ -1,0 +1,6 @@
+services:
+  techfest:
+    build: .
+    container_name: techfest-container
+    ports:
+      - "8080:80"
